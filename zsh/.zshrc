@@ -25,6 +25,7 @@ alias gl='git pull'
 alias gp='git push'
 alias gst='git status'
 alias gss='git status --short'
+alias gr='cd $(git rev-parse --show-toplevel)'
 
 # Well being
 alias fajront='exit'
@@ -37,6 +38,7 @@ alias ld="lsd -ld */"
 # Default editor
 export VISUAL="nvim"
 export EDITOR="nvim"
+export K9S_CONFIG_DIR="$HOME/.config/k9s"
 
 # Autocomplete
 zstyle ':completion:*' matcher-list '' 'm:{a-zA-Z}={A-Za-z}' 'r:|=*' 'l:|=* r:|=*'
