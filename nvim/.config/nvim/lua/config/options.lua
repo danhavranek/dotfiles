@@ -6,7 +6,7 @@ vim.opt.clipboard = { "unnamed", "unnamedplus" }
 
 -- Animations
 -- vim.g.snacks_animate = false
-vim.g.snacks_animate_scroll = false
+vim.g.snacks_animate = false
 
 -- Color scheme
 vim.g.gruvbox_material_background = "hard"
