@@ -8,15 +8,27 @@
 	process = git-lfs filter-process
 	required = true
 
+[push]
+  autoSetupRemote = true
+
 [core]
   editor = nvim
-  pager = bat
+  pager = delta
   excludesfile = ~/.gitignore_global
+
+[delta]
+  navigate = true
+
 [diff]
-  tool = nvimdiff
-  guitool = nvimdiff
+  tool = vimdiff
+
 [merge]
-  tool = nvimdiff
-  conflictstyle = diff3
+  tool = vimdiff
+  conflictstyle = zdiff3
+
 [difftool]
   prompt = false
+
+[mergetool "vimdiff"]
+    cmd = nvim -d $LOCAL $BASE $REMOTE $MERGED \
+          -c '$wincmd w' -c 'wincmd J'
