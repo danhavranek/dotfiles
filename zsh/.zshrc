@@ -87,12 +87,14 @@ export NVM_DIR="$HOME/.nvm"
 # Homebrew binaries priority
 export PATH="/opt/homebrew/bin:$PATH"
 
-# If you want to use Homebrew as a different user, uncomment the following alias
-# and replace [brew_user] with the user that installed brew on this system.
-# See https://www.codejam.info/2021/11/homebrew-multi-user.html for expanation.
-# alias brew='sudo -Hu [brew_user] brew'
+# Multi-user Homebrew: https://www.codejam.info/2021/11/homebrew-multi-user.html
+if [[ "$(stat -f %Su /opt/homebrew 2>/dev/null)" != "$USER" ]]; then
+  alias brew='sudo -Hu dan brew'
+fi
 
 export PATH="$HOME/.local/bin:$PATH"
+
+export XDG_CONFIG_HOME="$HOME/.config"
 
 # Go global
 export PATH="$HOME/go/bin:$PATH"
