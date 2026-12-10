@@ -1,11 +1,14 @@
 ######## Options ########
 
-font-family = "Menlo, monospace"
+# font-family = "Menlo"
+# font-family = "Iosevka Term"
+font-family = "Fira Code"
 font-style = regular
 font-size = 12
 font-thicken = true
+font-thicken-strength = 64
 
-theme = gruvbox-material-hard-dark
+theme = everforest-hard-dark-bg
 
 window-width = 112
 window-height = 32
